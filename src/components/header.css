@@ -1,0 +1,22 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid black;
+  width: 90%;
+  margin: 1rem auto 0 auto;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem 1rem 0 0;
+  min-height: 10rem;
+  max-width: 700px;
+}
+
+.main-icon {
+  width: 8rem;
+}
+
+.gym-icon {
+  width: 7rem;
+  padding-right: 1rem;
+}

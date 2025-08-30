@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FoodLens</string>
+    <string name="title_activity_main">FoodLens</string>
+    <string name="package_name">com.naveen.foodlens</string>
+    <string name="custom_url_scheme">com.naveen.foodlens</string>
+</resources>
